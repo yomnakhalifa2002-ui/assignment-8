@@ -1,0 +1,67 @@
+img{
+    width: 30px;
+    height: 30px;
+}
+.button-bg{
+    background: linear-gradient(90deg,rgba(88, 54, 247, 1) 71%, rgba(125, 97, 250, 1) 100%, rgba(110, 80, 242, 1) 86%);
+}
+button{
+    border: none;
+}
+.i-bg{
+    background: linear-gradient(90deg,rgba(88, 54, 247, 1) 71%, rgba(125, 97, 250, 1) 100%, rgba(110, 80, 242, 1) 86%);
+}
+.i-square{
+    width: 50px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+span{
+    color: #7F22FE;
+}
+body{
+    background-color: #F8FAFC;
+}
+.bg-blue{
+    background: linear-gradient(102deg,rgba(79, 146, 255, 1) 0%, rgba(17, 107, 250, 1) 33%);
+}
+.bg-yellow{
+    background: linear-gradient(102deg,rgba(255, 224, 161, 1) 0%, rgba(255, 170, 0, 1) 33%);
+}
+.bg-red{
+    background: linear-gradient(102deg,rgba(255, 140, 165, 1) 0%, rgba(251, 24, 75, 1) 33%);
+}
+.extra-shadow:hover{
+    box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+}
+.bg-grey{
+    background-color: #F3F4F6;
+    color: #D1D5DC;
+}
+.bg-yellowish{
+    background-color: #FFFAEB;
+}
+.cancel-btn-bg{
+    background-color: #E5E7EB;
+}
+form{
+    scroll-behavior: smooth;
+}
+.i-style:hover{
+    color: #EC003F;
+    background-color: #FFF1F2;
+}
+.phone-i{
+    color: #155DFC;
+    background-color: #DBEAFE;
+}
+.email-i{
+    color: #7F22FE;
+    background-color: #EDE9FE;
+}
+.location-i{
+    color: #009966;
+    background-color: #D0FAE5;
+}
