@@ -11,7 +11,7 @@ button{
 .i-bg{
     background: linear-gradient(90deg,rgba(88, 54, 247, 1) 71%, rgba(125, 97, 250, 1) 100%, rgba(110, 80, 242, 1) 86%);
 }
-.i-square{
+.i-square{ /*this class makes every icon square shaped*/
     width: 50px;
     height: 50px;
     display: flex;
@@ -21,9 +21,10 @@ button{
 span{
     color: #7F22FE;
 }
-body{
+body{ /*for the website's main bg color*/
     background-color: #F8FAFC;
 }
+/*icons colors*/
 .bg-blue{
     background: linear-gradient(102deg,rgba(79, 146, 255, 1) 0%, rgba(17, 107, 250, 1) 33%);
 }
@@ -40,6 +41,10 @@ body{
     background-color: #F3F4F6;
     color: #D1D5DC;
 }
+/*.purple-border-shadow{
+    border: purple solid 1px;
+    box-shadow: #C7A9FF;
+}*/
 .bg-yellowish{
     background-color: #FFFAEB;
 }
@@ -64,4 +69,15 @@ form{
 .location-i{
     color: #009966;
     background-color: #D0FAE5;
+}
+.group-bg{
+    background-color: #DBEAFE;
+    width: fit-content;
+    height: fit-content;
+}
+.group-bg span{
+    color: #1447E8;
+}
+.bg-grey-card{
+    background-color: #FAFBFC;
 }
